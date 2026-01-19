@@ -57,6 +57,23 @@ On Unix, Linux, BSD, macOS, and Cygwin::
 
 This will install Python as ``python3``.
 
+Quick Start for Contributors
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+1. **Clone the repository:**
+   ``git clone https://github.com/python/cpython.git``
+2. **Build Python:**
+   ``./configure --with-pydebug && make -j``
+3. **Run tests:**
+   - To run all tests: ``./python -m test``
+   - To run a specific test: ``./python -m test test_os``
+4. **Create a virtual environment for development:**
+   ``./python -m venv venv && source venv/bin/activate``
+5. **Install development tools:**
+   ``python -m pip install pre-commit ruff``
+6. **Install pre-commit hooks:**
+   ``pre-commit install``
+
 You can pass many options to the configure script; run ``./configure --help``
 to find out more.  On macOS case-insensitive file systems and on Cygwin,
 the executable is called ``python.exe``; elsewhere it's just ``python``.
